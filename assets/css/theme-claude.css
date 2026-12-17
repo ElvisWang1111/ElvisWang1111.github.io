@@ -992,3 +992,22 @@ body.theme-claude .publications .pub-content .links {
   visibility: visible;
   opacity: 1;
 }
+
+/* 屏幕较窄时，提示框以整行作者为中心，避免超出屏幕。 */
+@media (max-width: 1360px) {
+  .publications .author {
+    position: relative;
+  }
+
+  .author-info {
+    position: static;
+  }
+
+  .author-info .tooltip {
+    max-width: min(380px, 100%);
+  }
+
+  .author-info .tooltip::after {
+    display: none;
+  }
+}
